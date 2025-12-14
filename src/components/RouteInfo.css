@@ -1,0 +1,89 @@
+.route-info {
+  padding: 16px;
+  background: linear-gradient(135deg, #f5f7fa 0%, #e9ecef 100%);
+  border-top: 2px solid #667eea;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.route-info h3 {
+  margin: 0 0 12px 0;
+  font-size: 16px;
+  color: #1a237e;
+}
+
+.mode-selector {
+  margin-bottom: 12px;
+}
+
+.mode-selector label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.mode-buttons {
+  display: flex;
+  gap: 6px;
+}
+
+.mode-btn {
+  flex: 1;
+  padding: 8px 10px;
+  background: white;
+  border: 1px solid #d0d0d0;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #555;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.mode-btn:hover {
+  border-color: #667eea;
+  color: #667eea;
+  background: #f0f4ff;
+}
+
+.mode-btn.active {
+  background: #667eea;
+  color: white;
+  border-color: #667eea;
+}
+
+.route-details {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid #d0d0d0;
+}
+
+.detail-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+}
+
+.detail-item .label {
+  color: #666;
+  font-weight: 500;
+}
+
+.detail-item .value {
+  color: #1a237e;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.loading {
+  padding: 12px 0;
+  text-align: center;
+  color: #667eea;
+  font-size: 13px;
+  font-style: italic;
+}
